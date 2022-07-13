@@ -7,7 +7,7 @@ This part focus on the FrontEnd(interface design of user and showing information
 
 During the development, it's practiced SCRUM and time management. 
 
-— Languages & technologies involved: HTML, CSS, JS, Bootstrap, Angular.
+— Languages & technologies involved: HTML, CSS, JS, Bootstrap, TypeScript, Angular.
 
 — Tools & programs: Visual Studio Code, GIT
 
