@@ -10,3 +10,10 @@ The structure is made up of 6 sections:
 - projects.
 - contact.
 
+# Mock-up
+
+The mock-up of the website was designed based on the prototype and created with:
+- HTML5: structure with semantic.
+- CSS3 : style, responsive and animations.
+- Bootstrap 5: templates.
+- JavaScript: behavior.
