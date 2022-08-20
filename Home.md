@@ -12,5 +12,7 @@ During the development, it's practiced SCRUM and time management.
 — Languages & technologies involved: HTML, CSS, JS, Bootstrap, TypeScript, Angular.
 
 — Tools & programs: Visual Studio Code, GIT
-![favicon](https://user-images.githubusercontent.com/89879671/185710237-46a022b1-99ea-4ebc-8339-a10938db2d4d.png)
+
+![favicon](https://user-images.githubusercontent.com/89879671/185722578-cab19ce4-a7de-4ef0-bfe1-1e4c17134467.png)
+
 
