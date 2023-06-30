@@ -1,7 +1,8 @@
 
-[CV_Bayerque_Federico.pdf](https://github.com/FedeBayer/portfolio-FrontEnd/files/11628430/CV_Bayerque_Federico.pdf)
+
+[CV_Bayerque_Federico.pdf](https://github.com/bayerrz/portfolio-FrontEnd/files/11923283/CV_Bayerque_Federico.pdf)
 
 
-![CV](https://github.com/FedeBayer/portfolio-FrontEnd/assets/89879671/11f79cdb-bfa2-4ba9-b3c9-acb85a3e92c0)
+![CV](https://github.com/bayerrz/portfolio-FrontEnd/assets/89879671/dc4d3ab3-a87e-40d8-a5ba-774ddddf15a5)
 
 
