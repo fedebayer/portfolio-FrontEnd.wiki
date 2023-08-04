@@ -5,8 +5,7 @@
 
 
 
-
-![CV](https://github.com/fedebayer/portfolio-FrontEnd/assets/89879671/767cbc20-2f79-4deb-afd7-0aab44119ef7)
+![CV](https://github.com/fedebayer/portfolio-FrontEnd/assets/89879671/83c9c52e-37d0-463c-a279-00644767f3d8)
 
 
 
